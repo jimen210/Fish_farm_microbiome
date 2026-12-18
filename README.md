@@ -1,5 +1,4 @@
 
-> [!TIP]
 # 📓 Fish Farms Microbiome
 
 ## 🦠 Background 
