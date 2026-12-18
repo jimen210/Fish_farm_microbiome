@@ -1,0 +1,40 @@
+name: 📝 Analysis summary
+description: Provide context about analyzing our project data with bioinformatics/statistical tools.
+body:
+ - type: input
+   id: Data-type
+   attributes:
+     label: What type of data are you analyzing?
+     placeholder: e.g. Target enriched long-read data
+   validations:
+     required: true
+ - type: input
+   id: Software
+   attributes:
+     label: What software (and version) are you using to analyze your data?
+     placeholder: e.g. TELCoMB v1.0.0
+   validations:
+     required: true
+ - type: dropdown
+   id: Compute
+   attributes:
+     label: What compute resources are you using?
+     multiple: true
+     options:
+       - Noyes partition (e.g. acl97)
+       - Slurm job partitions
+       - Open OnDemand
+       - Your local computer
+       - Other
+   validations:
+     required: true
+ - type: textarea
+   id: Task-description
+   attributes:
+     label: Please provide context about the analysis.
+     description: |
+      - 💡**Tip:** Tag related issues or references here.
+      - ⚠️ **Warning:** Bumpy analysis ahead w/o data management. Please, buckle up all important files.
+     placeholder: Add description here...
+   validations:
+     required: true

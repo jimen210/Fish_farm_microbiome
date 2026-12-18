@@ -1,0 +1,33 @@
+name: 🐘 Data migration
+description: Log the migration of project data
+body:
+ - type: input
+   id: Software
+   attributes:
+     label: What software (and version) are you using to migrate your data?
+     placeholder: e.g. Globus
+   validations:
+     required: true
+ - type: dropdown
+   id: Compute
+   attributes:
+     label: What compute resources are you using?
+     multiple: true
+     options:
+       - Noyes partition (e.g. acl97)
+       - Slurm job partitions
+       - Open OnDemand
+       - Your local computer
+       - Other
+   validations:
+     required: true
+ - type: textarea
+   id: Data-locations
+   attributes:
+     label: Please provide context about the data migration.
+     description: |
+      - 💡**Tip:** Tag related issues or references here.
+      - ⚠️ **Warning:** Bumpy analysis ahead w/o data management. Please, buckle up all important files.
+     placeholder: Add description here...
+   validations:
+     required: true

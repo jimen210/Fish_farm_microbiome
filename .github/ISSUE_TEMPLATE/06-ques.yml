@@ -1,0 +1,22 @@
+name: 🧵 Discussion thread
+description: Discuss ideas or questions related to the project.
+body:
+ - type: dropdown
+   id: lab-type
+   attributes:
+     label: What area of the lab is this related to?
+     options:
+       - Physical (wet) lab
+       - Computer (dry) lab
+       - Both
+   validations:
+     required: true
+ - type: textarea
+   id: Task-description
+   attributes:
+     label: Please provide your thoughts. 
+     description: |
+      - 💡**Tip:** Tag related issues or references here.
+     placeholder: Add description here...
+   validations:
+     required: true

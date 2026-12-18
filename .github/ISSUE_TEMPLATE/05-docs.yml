@@ -1,0 +1,22 @@
+name: ⚡ Doc generator
+description: Create documetation materials to aid in our scientific communication.
+body:
+ - type: dropdown
+   id: lab-type
+   attributes:
+     label: What area of the lab is this related to?
+     options:
+       - Physical (wet) lab
+       - Computer (dry) lab
+       - Both
+   validations:
+     required: true
+ - type: textarea
+   id: Task-description
+   attributes:
+     label: Please provide context about documentation here.
+     description: |
+      - 💡**Tip:** Tag related issues or references here.
+     placeholder: Add description here...
+   validations:
+     required: true
